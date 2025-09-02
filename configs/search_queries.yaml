@@ -1,6 +1,10 @@
 query_templates:
   - "site:{domain} filetype:pdf (report OR threat OR intelligence) -presentation -slides"
+  - "site:{domain} (pdf) (APT OR \"threat report\" OR \"annual report\")"
 api:
-  provider: "bing"
+  provider: "bing"    # or serpapi / google_cse
   key_env: "SEARCH_API_KEY"
   per_vendor_limit: 300
+filters:
+  exclude_url_regex: "(?i)slides|ppt|marketing|datasheet|brochure"
+  must_include_regex: "(?i)report|threat|campaign|actor|analysis"

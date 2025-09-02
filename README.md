@@ -1,9 +1,10 @@
-# CTI Report Harvester
+# TI Collect
 
-Build a deduped corpus of vendor CTI PDFs → JSONL.
+Threat Intel Collector – build a deduped corpus of vendor CTI PDFs → JSONL.
 
 ## Quickstart
 ```bash
 make setup
-cti-harvester --help
+make dev
+ti-collect --help
 
