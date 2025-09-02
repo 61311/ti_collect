@@ -1,2 +1,9 @@
-# ti_collect
-description = "CTI Report Harvester – build deduped vendor CTI PDF corpus → JSONL"
+# CTI Report Harvester
+
+Build a deduped corpus of vendor CTI PDFs → JSONL.
+
+## Quickstart
+```bash
+make setup
+cti-harvester --help
+

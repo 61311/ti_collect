@@ -1,0 +1,22 @@
+[project]
+name = "cti-report-harvester"
+version = "0.1.0"
+description = "CTI Report Harvester – build deduped vendor CTI PDF corpus → JSONL"
+requires-python = ">=3.11"
+
+dependencies = [
+    "typer[all]",
+    "requests",
+    "requests-cache",
+    "backoff",
+    "pymupdf",
+    "pdfminer.six",
+    "pytesseract",
+    "pillow",
+    "dateparser",
+    "pydantic",
+    "rich",
+    "datasketch",
+    "fastapi",
+    "uvicorn",
+]

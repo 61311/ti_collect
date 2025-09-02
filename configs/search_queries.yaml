@@ -1,0 +1,6 @@
+query_templates:
+  - "site:{domain} filetype:pdf (report OR threat OR intelligence) -presentation -slides"
+api:
+  provider: "bing"
+  key_env: "SEARCH_API_KEY"
+  per_vendor_limit: 300

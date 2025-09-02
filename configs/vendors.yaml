@@ -1,0 +1,9 @@
+vendors:
+  - name: Mandiant
+    domains: [mandiant.com, fireeye.com]
+  - name: Microsoft
+    domains: [microsoft.com, microsoft.com/en-us/security/blog]
+  - name: CrowdStrike
+    domains: [crowdstrike.com]
+  - name: Kaspersky
+    domains: [securelist.com]
